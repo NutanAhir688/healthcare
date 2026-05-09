@@ -1,0 +1,4 @@
+/* App global styles - layout constraints removed to allow full-width pages */
+#root {
+  min-height: 100vh;
+}
